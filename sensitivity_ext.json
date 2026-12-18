@@ -1,0 +1,63 @@
+{
+ "base": "2021-01",
+ "end": "2026-12",
+ "launch_months_dropped": 3,
+ "ratio_end_over_2021-01": {
+  "farmable/orig/tornqvist": {
+   "p5": 0.432,
+   "median": 0.586,
+   "p95": 0.775,
+   "full_basket": 0.582,
+   "n_items": 46
+  },
+  "farmable/orig/jevons": {
+   "p5": 0.693,
+   "median": 0.927,
+   "p95": 1.238,
+   "full_basket": 0.935,
+   "n_items": 46
+  },
+  "farmable/ext/tornqvist": {
+   "p5": 0.3,
+   "median": 0.504,
+   "p95": 0.783,
+   "full_basket": 0.469,
+   "n_items": 104
+  },
+  "farmable/ext/jevons": {
+   "p5": 0.981,
+   "median": 1.205,
+   "p95": 1.483,
+   "full_basket": 1.203,
+   "n_items": 104
+  },
+  "rare/orig/tornqvist": {
+   "p5": 0.237,
+   "median": 0.64,
+   "p95": 1.111,
+   "full_basket": 0.576,
+   "n_items": 22
+  },
+  "rare/orig/jevons": {
+   "p5": 0.637,
+   "median": 0.98,
+   "p95": 1.61,
+   "full_basket": 1.012,
+   "n_items": 22
+  },
+  "rare/ext/tornqvist": {
+   "p5": 0.425,
+   "median": 0.734,
+   "p95": 1.088,
+   "full_basket": 0.683,
+   "n_items": 112
+  },
+  "rare/ext/jevons": {
+   "p5": 1.047,
+   "median": 1.353,
+   "p95": 1.723,
+   "full_basket": 1.345,
+   "n_items": 112
+  }
+ }
+}
